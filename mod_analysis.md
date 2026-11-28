@@ -8,11 +8,11 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 - UPGRADE: **22**
 - SLICE: **1150**
 - SLICE_6E: **235**
-- CALIBRATE: **107**
+- CALIBRATE: **108**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
-- KEEP: **664**
+- KEEP: **663**
 
 ## Globalny optimizer 6-slotowy
 
@@ -62,6 +62,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Square Offense % 8.5% | POSTAĆ: BOSSNASS | Potency | 6A | 15 | 100.0% | 65.2% | 41.0% | 0.0% | 79.2% | 65.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: BOOMADIER | Speed | 6A | 15 | 100.0% | 84.2% | 40.9% | 0.0% | 83.3% | 84.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: STORMTROOPERLUKE | Health | 6A | 15 | 100.0% | 71.3% | 40.7% | 0.0% | 76.7% | 71.3% | calibration |
+| CALIBRATE | Circle Protection % 24% | POSTAĆ: ADMIRALPIETT | Health | 6A | 15 | 100.0% | 64.2% | 40.5% | 0.0% | 75.0% | 64.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: GRANDMOFFTARKIN | Speed | 6A | 15 | 100.0% | 64.0% | 40.5% | 0.0% | 79.2% | 64.0% | calibration |
 | CALIBRATE | Arrow Protection % 24% | POSTAĆ: VANGUARDTEMPLEGUARD | Speed | 6A | 15 | 100.0% | 66.0% | 40.4% | 0.0% | 70.8% | 66.0% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: VANGUARDTEMPLEGUARD | Speed | 6A | 15 | 100.0% | 82.3% | 40.2% | 0.0% | 75.0% | 82.3% | calibration |
@@ -94,7 +95,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: GRANDADMIRALTHRAWN | Speed | 6A | 15 | 100.0% | 83.5% | 33.4% | 0.0% | 75.0% | 83.5% | calibration |
 | CALIBRATE | Cross Tenacity % 35% | POSTAĆ: REY | Critical Damage | 6A | 15 | 100.0% | 63.0% | 33.2% | 0.0% | 83.3% | 63.0% | calibration |
 | CALIBRATE | Triangle Health % 16% | POSTAĆ: OPERATIVE | Speed | 6A | 15 | 100.0% | 62.8% | 32.7% | 0.0% | 66.7% | 62.8% | calibration |
-| CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: VADER | Critical Damage | 6A | 15 | 100.0% | 82.0% | 32.6% | 0.0% | 76.7% | 82.0% | calibration |
 
 ### JARJARBINKS — najlepszy wirtualny build 6/6
 
