@@ -6,9 +6,9 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 
 - Modów: **2184**
 - UPGRADE: **22**
-- SLICE: **1150**
+- SLICE: **1149**
 - SLICE_6E: **235**
-- CALIBRATE: **108**
+- CALIBRATE: **109**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
