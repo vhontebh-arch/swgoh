@@ -53,6 +53,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Circle Health % 16% | POSTAĆ: HONDO | Speed | 6A | 15 | 100.0% | 55.3% | 43.5% | 0.0% | 83.3% | 55.3% | calibration |
 | CALIBRATE | Triangle Health % 16% | POSTAĆ: ADMIRALPIETT | Speed | 6A | 15 | 100.0% | 58.0% | 42.9% | 0.0% | 79.2% | 58.0% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 81.0% | 42.8% | 0.0% | 88.9% | 81.0% | calibration |
+| CALIBRATE | Square Offense % 8.5% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 70.2% | 42.8% | 0.0% | 72.2% | 70.2% | calibration |
 | CALIBRATE | Cross Health % 16% | POSTAĆ: DEDRAMEERO | Health | 6A | 15 | 100.0% | 78.2% | 42.6% | 0.0% | 66.7% | 78.2% | calibration |
 | CALIBRATE | Circle Health % 16% | POSTAĆ: GLREY | Health | 6A | 15 | 100.0% | 65.3% | 42.1% | 0.0% | 73.3% | 65.3% | calibration |
 | CALIBRATE | Cross Tenacity % 35% | POSTAĆ: SEVENTHSISTER | Speed | 6A | 15 | 100.0% | 74.0% | 42.0% | 0.0% | 83.3% | 74.0% | calibration |
@@ -86,7 +87,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Circle Health % 16% | POSTAĆ: ENFYSNEST | Tenacity | 6A | 15 | 100.0% | 71.0% | 36.2% | 0.0% | 83.3% | 71.0% | calibration |
 | CALIBRATE | Cross Potency % 30% | POSTAĆ: VADER | Critical Damage | 6A | 15 | 100.0% | 67.3% | 36.1% | 0.0% | 75.0% | 67.3% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: HOTHLEIA | Critical Chance | 6A | 15 | 100.0% | 69.2% | 36.0% | 0.0% | 79.2% | 69.2% | calibration |
-| CALIBRATE | Square Offense % 8.5% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 59.2% | 35.5% | 0.0% | 75.0% | 59.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: DEDRAMEERO | Health | 6A | 15 | 100.0% | 71.3% | 35.2% | 0.0% | 76.7% | 71.3% | calibration |
 | CALIBRATE | Triangle Protection % 24% | POSTAĆ: SANASTARROS | Health | 6A | 15 | 100.0% | 70.3% | 35.2% | 0.0% | 61.1% | 70.3% | calibration |
 | CALIBRATE | Cross Protection % 24% | POSTAĆ: REYJEDITRAINING | Health | 6A | 15 | 100.0% | 61.2% | 34.1% | 0.0% | 83.3% | 61.2% | calibration |
