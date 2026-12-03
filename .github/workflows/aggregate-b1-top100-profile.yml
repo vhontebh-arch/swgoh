@@ -1,0 +1,94 @@
+name: Aggregate B1 Top 100 Guilds profile
+on:
+  push:
+    branches: [optimizer-v2]
+    paths: [.github/workflows/aggregate-b1-top100-profile.yml]
+permissions:
+  actions: read
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47090976577
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: vhontebh-arch/swgoh
+          pattern: b1-top100-shard-*
+          path: shards
+          merge-multiple: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build profile JSON
+        run: |
+          python - <<'PY'
+          import json,glob,statistics
+          from collections import Counter,defaultdict
+          from datetime import datetime,timezone
+          SET_NAMES={1:"Health",2:"Offense",3:"Defense",4:"Speed",5:"Crit Chance",6:"Crit Damage",7:"Potency",8:"Tenacity"}
+          SET_SIZES={"Health":2,"Offense":4,"Defense":2,"Speed":4,"Crit Chance":2,"Crit Damage":4,"Potency":2,"Tenacity":2}
+          SLOT_NAMES={1:"Square",2:"Arrow",3:"Diamond",4:"Triangle",5:"Circle",6:"Cross"}
+          STAT_NAMES={1:"Health",5:"Speed",16:"Critical Damage %",17:"Potency",18:"Tenacity",28:"Protection",39:"Accuracy",41:"Offense",42:"Defense",48:"Offense %",49:"Defense %",53:"Critical Chance %",54:"Critical Avoidance",55:"Health %",56:"Protection %",57:"Speed %"}
+          FLAT={1,5,28,41,42}; PERCENT={16,17,18,48,49,53,54,55,56,57}
+          def getstat(mod,key):
+              s=(mod.get(key) or {}).get("stat") or {}; sid=int(s.get("unitStatId",-1))
+              val=float(s.get("statValueDecimal","0"))
+              if sid in FLAT: val/=10000
+              elif sid in PERCENT: val/=100
+              return STAT_NAMES.get(sid,f"Stat {sid}"),val
+          rows=[]; errors=[]; fetched=0; requested=0
+          files=glob.glob("shards/**/b1-shard.json",recursive=True)
+          if len(files)!=10: raise RuntimeError(f"Expected 10 shard files, found {len(files)}")
+          for fn in files:
+              d=json.load(open(fn)); rows.extend(d["fully_modded_b1_mods"]); errors.extend(d["player_errors"])
+              fetched+=d["players_fetched"]; requested+=d["players_requested"]
+          if len(rows)<100: raise RuntimeError(f"Insufficient fully modded B1 sample: {len(rows)}")
+          sets=Counter(); prim={x:Counter() for x in ("Arrow","Triangle","Circle","Cross")}
+          sec=Counter(); vals=defaultdict(list); completed_set_counts=Counter()
+          incomplete_builds=0
+          for mods in rows:
+              sc=Counter()
+              for m in mods:
+                  definition=str(m.get("definitionId","")).zfill(3)
+                  setid,slotid=int(definition[0]),int(definition[2])
+                  sn=SET_NAMES[setid]; sc[sn]+=1
+                  slot=SLOT_NAMES[slotid]
+                  if slot in prim:
+                      n,_=getstat(m,"primaryStat"); prim[slot][n]+=1
+                  for x in m.get("secondaryStat") or []:
+                      stat=x.get("stat") or {}; sid=int(stat.get("unitStatId",-1))
+                      name=STAT_NAMES.get(sid,f"Stat {sid}")
+                      v=float(stat.get("statValueDecimal","0"))
+                      if sid in FLAT: v/=10000
+                      elif sid in PERCENT: v/=100
+                      sec[name]+=1; vals[name].append(v)
+              combo=[]; fully_complete=True; total_completed=0
+              for name,n in sc.items():
+                  size=SET_SIZES[name]; groups=n//size; completed_set_counts[name]+=groups
+                  if n%size: fully_complete=False
+                  if groups:
+                      label=("" if groups==1 else "Double " if groups==2 else "Triple ")+name
+                      combo.append((-groups*size,name,label)); total_completed+=groups*size
+              if not fully_complete or total_completed!=6:
+                  incomplete_builds+=1
+                  continue
+              sets[" + ".join(x[2] for x in sorted(combo))]+=1
+          def pct(c,total): return {k:round(v*100/total,4) for k,v in sorted(c.items(),key=lambda z:(-z[1],z[0]))}
+          sec_focus={}
+          total_sec=sum(sec.values())
+          for name,count in sec.most_common(4):
+              sec_focus[name]={"average":round(statistics.mean(vals[name]),4),"focus_pct":round(count/total_sec*100,4)}
+          set_prefs={}
+          max_sets=max(completed_set_counts.values(),default=1)
+          for name,count in completed_set_counts.most_common():
+              if count: set_prefs[name]=round(count/max_sets,4)
+          result={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"guild_count":100,"unique_players_requested":requested,"players_fetched":fetched,"player_error_count":len(errors),"b1_fully_modded_count":len(rows),"incomplete_set_builds":incomplete_builds,"source":{"name":"Top 100 Guilds","url":"https://swgoh.gg/units/mercenary-guard-droid-b1/best-mods/?s=GUILDTOP100","units_fully_modded":len(rows),"set_combinations_pct":pct(sets,len(rows)),"set_preferences":set_prefs,"primary_pct":{k:pct(v,len(rows)) for k,v in prim.items()},"secondary_focus":sec_focus,"source_method":"Comlink live aggregation of all players in the Top 100 guilds by Galactic Power"}}
+          open("b1_top100_profile.json","w").write(json.dumps(result,ensure_ascii=False,indent=2))
+          print(json.dumps(result,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b1-top100-profile
+          path: b1_top100_profile.json
+          retention-days: 7
