@@ -4,15 +4,15 @@ Model rozdziela **jakość obecnych rolli**, **potencjał dalszego rozwoju**, **
 
 W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłącznie przez slot, set, primary, secondary, gwiazdki, tier i poziom; wewnętrzne ID nie są pokazywane.
 
-- Modów: **2184**
-- UPGRADE: **22**
-- SLICE: **1147**
-- SLICE_6E: **236**
+- Modów: **2196**
+- UPGRADE: **30**
+- SLICE: **1148**
+- SLICE_6E: **237**
 - CALIBRATE: **110**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
-- KEEP: **663**
+- KEEP: **665**
 
 ## Globalny optimizer 6-slotowy
 
