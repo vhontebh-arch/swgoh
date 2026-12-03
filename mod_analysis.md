@@ -8,7 +8,7 @@
 - **Walidacja fizyczna całego łańcucha:** POTWIERDZONA
 - **Ocena:** REKOMENDACJA — dodatni bilans całego łańcucha, bez wykrytej straty u dawców
 - **Interpretacja:** bilans obejmuje cel i wszystkich dotkniętych dawców, liczony tą samą nieprojekcyjną punktacją pełnego buildu.
-- **Łączny bilans profilu rosteru:** +88.89 pkt
+- **Łączny bilans profilu rosteru:** +100.64 pkt
 - **Liczba modów docelowych:** 6/6
 
 ## Bilans całej operacji — ta sama punktacja przed/po
@@ -17,9 +17,9 @@ Wynik każdego buildu jest liczony bez projekcji przyszłych rolli i bez założ
 
 | Postać | Rola w łańcuchu | Wynik przed | Wynik po | Zmiana |
 |---|---|---:|---:|---:|
-| B1MERCDROID | CEL | 0.00 | 88.89 | +88.89 |
+| B1MERCDROID | CEL | 0.00 | 100.64 | +100.64 |
 
-**ŁĄCZNA ZMIANA: +88.89 pkt.**
+**ŁĄCZNA ZMIANA: +100.64 pkt.**
 
 ## Docelowy zestaw — B1MERCDROID
 
@@ -62,7 +62,7 @@ Wynik każdego buildu jest liczony bez projekcji przyszłych rolli i bez założ
 - **Proponowany mod:** Cross / Potency / Offense % 5.88% / secondary: Speed 5, Offense 87, Protection 1217, Critical Chance % 2.97% / 5★ B lvl15
 - **Źródło:** MAGAZYN
 
-- **Zmiana rzeczywistego wyniku buildu:** +88.9 pkt — wyliczona wyłącznie z aktualnych statystyk sześciu wybranych modów.
+- **Zmiana rzeczywistego wyniku buildu:** +100.6 pkt — wyliczona wyłącznie z aktualnych statystyk sześciu wybranych modów.
 
 ## Założenia oceny buildu
 
