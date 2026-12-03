@@ -6516,6 +6516,327 @@
         "Critical Chance %": 0.3561,
         "Protection": 0.3618
       }
+    },
+    "B1MERCDROID": {
+      "name": "Mercenary Guard Droid (B1)",
+      "role": "tank",
+      "source_model": {
+        "method": "live SWGOH.GG Best Mods pages; equal-weight average of configured slices",
+        "refreshed_at_utc": "2026-12-03T11:01:52Z",
+        "sources": [
+          {
+            "name": "Top 1000 Kyber GAC",
+            "url": "https://swgoh.gg/units/mercenary-guard-droid-b1/best-mods/",
+            "units_fully_modded": 891,
+            "set_combinations_pct": {
+              "Offense + Potency": 40.96,
+              "Speed + Potency": 24.91,
+              "Speed + Health": 5.16,
+              "Offense + Crit Chance": 4.82,
+              "Offense + Health": 4.15,
+              "Speed + Crit Chance": 2.58,
+              "Speed + Defense": 1.79,
+              "Speed + Tenacity": 1.68,
+              "Speed": 1.23
+            },
+            "primary_pct": {
+              "Arrow": {
+                "Speed": 81.36,
+                "Offense": 15.26,
+                "Protection": 1.68,
+                "Health": 0.56,
+                "Critical Avoidance": 0.56,
+                "Defense": 0.33,
+                "Accuracy": 0.22
+              },
+              "Triangle": {
+                "Offense": 53.31,
+                "Critical Damage": 25.81,
+                "Critical Chance": 8.64,
+                "Protection": 4.82,
+                "Defense": 3.92,
+                "Health": 3.47
+              },
+              "Circle": {
+                "Protection": 50.95,
+                "Health": 49.04
+              },
+              "Cross": {
+                "Potency": 48.7,
+                "Offense": 36.02,
+                "Protection": 4.93,
+                "Tenacity": 4.37,
+                "Health": 3.7,
+                "Defense": 2.24
+              }
+            },
+            "secondary_focus": {
+              "Speed": {
+                "average": 15.9,
+                "focus_pct": 21.63
+              },
+              "Potency": {
+                "average": 4.74,
+                "focus_pct": 9.25
+              },
+              "Offense": {
+                "average": 87.2,
+                "focus_pct": 8.81
+              },
+              "Offense %": {
+                "average": 2.89,
+                "focus_pct": 7.97
+              }
+            },
+            "set_preferences": {
+              "Offense": 0.758,
+              "Potency": 1,
+              "Speed": 0.567,
+              "Health": 0.1413,
+              "Crit Chance": 0.1123,
+              "Defense": 0.0272,
+              "Tenacity": 0.0255
+            }
+          },
+          {
+            "name": "Top 100 Guilds",
+            "url": "https://swgoh.gg/units/mercenary-guard-droid-b1/best-mods/?s=GUILDTOP100",
+            "units_fully_modded": 4468,
+            "set_combinations_pct": {
+              "Offense + Potency": 42.1665,
+              "Speed + Potency": 15.3984,
+              "Speed + Health": 6.0654,
+              "Triple Health": 4.4987,
+              "Offense + Health": 4.4763,
+              "Offense + Crit Chance": 2.6186,
+              "Speed + Crit Chance": 2.35,
+              "Double Health + Defense": 2.0367,
+              "Speed + Tenacity": 1.6115,
+              "Double Health + Potency": 1.1191,
+              "Speed + Defense": 0.8729,
+              "Offense + Tenacity": 0.6491,
+              "Defense + Health + Potency": 0.6043,
+              "Double Health + Tenacity": 0.6043,
+              "Crit Damage + Potency": 0.5819,
+              "Double Potency + Health": 0.5819,
+              "Double Defense + Health": 0.5372,
+              "Crit Damage + Health": 0.5148,
+              "Offense + Defense": 0.5148,
+              "Crit Chance + Health + Potency": 0.4029,
+              "Triple Potency": 0.3805,
+              "Crit Damage + Crit Chance": 0.3581,
+              "Health + Potency + Tenacity": 0.3133,
+              "Defense + Health + Tenacity": 0.2462,
+              "Double Health + Crit Chance": 0.2238,
+              "Crit Damage + Tenacity": 0.1567,
+              "Crit Chance + Health + Tenacity": 0.1343,
+              "Triple Defense": 0.1343,
+              "Triple Tenacity": 0.1343,
+              "Crit Chance + Defense + Health": 0.1119,
+              "Crit Damage + Defense": 0.1119,
+              "Double Defense + Potency": 0.1119,
+              "Double Potency + Crit Chance": 0.1119,
+              "Double Potency + Tenacity": 0.1119,
+              "Double Tenacity + Health": 0.1119,
+              "Double Potency + Defense": 0.0895,
+              "Double Tenacity + Potency": 0.0895,
+              "Defense + Potency + Tenacity": 0.0671,
+              "Double Crit Chance + Potency": 0.0671,
+              "Double Tenacity + Defense": 0.0671,
+              "Crit Chance + Defense + Potency": 0.0448,
+              "Crit Chance + Potency + Tenacity": 0.0448,
+              "Double Crit Chance + Tenacity": 0.0448,
+              "Double Defense + Crit Chance": 0.0448,
+              "Double Defense + Tenacity": 0.0448,
+              "Double Tenacity + Crit Chance": 0.0448,
+              "Triple Crit Chance": 0.0448,
+              "Double Crit Chance + Health": 0.0224
+            },
+            "set_preferences": {
+              "Potency": 1,
+              "Offense": 0.7814,
+              "Health": 0.5968,
+              "Speed": 0.4143,
+              "Crit Chance": 0.1101,
+              "Defense": 0.1064,
+              "Tenacity": 0.0808,
+              "Crit Damage": 0.0266
+            },
+            "primary_pct": {
+              "Arrow": {
+                "Speed": 76.6115,
+                "Offense": 16.9651,
+                "Protection": 1.9472,
+                "Health": 1.4548,
+                "Critical Avoidance": 1.41,
+                "Accuracy": 0.8505,
+                "Defense": 0.761
+              },
+              "Triangle": {
+                "Offense": 45.6804,
+                "Critical Damage": 18.5765,
+                "Critical Chance": 16.7637,
+                "Protection": 7.2292,
+                "Health": 6.1549,
+                "Defense": 5.5953
+              },
+              "Circle": {
+                "Health": 58.1021,
+                "Protection": 41.8979
+              },
+              "Cross": {
+                "Potency": 46.0385,
+                "Offense": 28.2901,
+                "Protection": 6.8935,
+                "Health": 6.8711,
+                "Tenacity": 6.4011,
+                "Defense": 5.5058
+              }
+            },
+            "secondary_focus": {
+              "Speed": {
+                "average": 14.6544,
+                "focus_pct": 21.4061
+              },
+              "Potency": {
+                "average": 4.4051,
+                "focus_pct": 8.6716
+              },
+              "Offense": {
+                "average": 79.0944,
+                "focus_pct": 8.3945
+              },
+              "Critical Chance %": {
+                "average": 3.5566,
+                "focus_pct": 7.8544
+              }
+            },
+            "source_method": "Comlink live aggregation of all players in the Top 100 guilds by Galactic Power",
+            "checked_at_utc": "2026-12-03T11:01:52.035138+00:00"
+          }
+        ]
+      },
+      "set_combinations": {
+        "Offense + Potency": 41.5632,
+        "Speed + Potency": 20.1542,
+        "Speed + Health": 5.6127,
+        "Offense + Crit Chance": 3.7193,
+        "Offense + Health": 4.3132,
+        "Speed + Crit Chance": 2.465,
+        "Speed + Defense": 1.3315,
+        "Speed + Tenacity": 1.6458,
+        "Speed": 0.615,
+        "Triple Health": 2.2494,
+        "Double Health + Defense": 1.0184,
+        "Double Health + Potency": 0.5595,
+        "Offense + Tenacity": 0.3246,
+        "Defense + Health + Potency": 0.3021,
+        "Double Health + Tenacity": 0.3021,
+        "Crit Damage + Potency": 0.2909,
+        "Double Potency + Health": 0.2909,
+        "Double Defense + Health": 0.2686,
+        "Crit Damage + Health": 0.2574,
+        "Offense + Defense": 0.2574,
+        "Crit Chance + Health + Potency": 0.2014,
+        "Triple Potency": 0.1903,
+        "Crit Damage + Crit Chance": 0.179,
+        "Health + Potency + Tenacity": 0.1567,
+        "Defense + Health + Tenacity": 0.1231,
+        "Double Health + Crit Chance": 0.1119,
+        "Crit Damage + Tenacity": 0.0784,
+        "Crit Chance + Health + Tenacity": 0.0672,
+        "Triple Defense": 0.0672,
+        "Triple Tenacity": 0.0672,
+        "Crit Chance + Defense + Health": 0.0559,
+        "Crit Damage + Defense": 0.0559,
+        "Double Defense + Potency": 0.0559,
+        "Double Potency + Crit Chance": 0.0559,
+        "Double Potency + Tenacity": 0.0559,
+        "Double Tenacity + Health": 0.0559,
+        "Double Potency + Defense": 0.0447,
+        "Double Tenacity + Potency": 0.0447,
+        "Defense + Potency + Tenacity": 0.0336,
+        "Double Crit Chance + Potency": 0.0336,
+        "Double Tenacity + Defense": 0.0336,
+        "Crit Chance + Defense + Potency": 0.0224,
+        "Crit Chance + Potency + Tenacity": 0.0224,
+        "Double Crit Chance + Tenacity": 0.0224,
+        "Double Defense + Crit Chance": 0.0224,
+        "Double Defense + Tenacity": 0.0224,
+        "Double Tenacity + Crit Chance": 0.0224,
+        "Triple Crit Chance": 0.0224,
+        "Double Crit Chance + Health": 0.0112
+      },
+      "set_preferences": {
+        "Offense": 0.7697,
+        "Potency": 1,
+        "Speed": 0.4906,
+        "Health": 0.369,
+        "Crit Chance": 0.1112,
+        "Defense": 0.0668,
+        "Tenacity": 0.0531,
+        "Crit Damage": 0.0133
+      },
+      "primary_preferences": {
+        "Arrow": {
+          "Speed": 0.789857,
+          "Offense": 0.161125,
+          "Protection": 0.018136,
+          "Health": 0.010074,
+          "Critical Avoidance": 0.00985,
+          "Defense": 0.005455,
+          "Accuracy": 0.005352
+        },
+        "Triangle": {
+          "Offense": 0.494952,
+          "Critical Damage": 0.221932,
+          "Critical Chance": 0.127019,
+          "Protection": 0.060246,
+          "Defense": 0.047577,
+          "Health": 0.048125
+        },
+        "Circle": {
+          "Protection": 0.46424,
+          "Health": 0.53571
+        },
+        "Cross": {
+          "Potency": 0.473693,
+          "Offense": 0.321551,
+          "Protection": 0.059117,
+          "Tenacity": 0.053856,
+          "Health": 0.052856,
+          "Defense": 0.038729
+        }
+      },
+      "secondary_focus_avg": {
+        "Speed": {
+          "average": 15.2772,
+          "focus_pct": 21.518
+        },
+        "Potency": {
+          "average": 4.5725,
+          "focus_pct": 8.9608
+        },
+        "Offense": {
+          "average": 83.1472,
+          "focus_pct": 8.6023
+        },
+        "Offense %": {
+          "average": 2.89,
+          "focus_pct": 7.97
+        },
+        "Critical Chance %": {
+          "average": 3.5566,
+          "focus_pct": 7.8544
+        }
+      },
+      "secondary_preferences": {
+        "Speed": 1,
+        "Potency": 0.4164,
+        "Offense": 0.3998,
+        "Offense %": 0.3704,
+        "Critical Chance %": 0.365
+      }
     }
   },
   "profile_status": {
