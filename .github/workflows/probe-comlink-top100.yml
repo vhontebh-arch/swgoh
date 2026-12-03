@@ -36,7 +36,16 @@ jobs:
               print("FIRST_GUILD_ID",gid)
               guild=c.get_guild(guild_id=gid,include_recent_guild_activity_info=False,enums=False)
               print("GUILD_KEYS",list(guild.keys()))
-              print("GUILD_SAMPLE",json.dumps(guild,ensure_ascii=False)[:10000])
+              print("GUILD_MEMBER_COUNT",len(guild.get("member",[])))
+              member=guild.get("member",[])[0]
+              print("FIRST_MEMBER_ID",member.get("playerId"))
+              player=c.get_player(player_id=member.get("playerId"),enums=False)
+              print("PLAYER_KEYS",list(player.keys()))
+              units=player.get("rosterUnit",[])
+              print("PLAYER_ROSTER_COUNT",len(units))
+              b1=[u for u in units if str(u.get("definitionId","")).startswith("B1MERCDROID:")]
+              print("B1_COUNT",len(b1))
+              if b1: print("B1_SAMPLE",json.dumps(b1[0],ensure_ascii=False)[:5000])
           PY
       - if: always()
         run: docker rm -f swgoh-comlink 2>/dev/null || true
