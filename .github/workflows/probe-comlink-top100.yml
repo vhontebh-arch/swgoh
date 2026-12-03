@@ -29,18 +29,14 @@ jobs:
               print("LEADERBOARD_TYPE",type(data).__name__)
               print("LEADERBOARD_KEYS",list(data.keys()) if isinstance(data,dict) else "")
               print("LEADERBOARD_SAMPLE",json.dumps(data,ensure_ascii=False)[:6000])
-              entries=[]
-              if isinstance(data,dict):
-                for k,v in data.items():
-                  if isinstance(v,list): entries=v; print("LIST_KEY",k,"COUNT",len(v)); break
-              if entries:
-                first=entries[0]
-                gid=first.get("guildId") or first.get("id")
-                print("FIRST_GUILD_ID",gid)
-                if gid:
-                  guild=c.get_guild(guild_id=gid,include_recent_guild_activity_info=False,enums=False)
-                  print("GUILD_KEYS",list(guild.keys()))
-                  print("GUILD_SAMPLE",json.dumps(guild,ensure_ascii=False)[:6000])
+              entries=(data.get("leaderboard") or [{}])[0].get("guild",[])
+              print("GUILD_COUNT",len(entries))
+              first=entries[0]
+              gid=first.get("id")
+              print("FIRST_GUILD_ID",gid)
+              guild=c.get_guild(guild_id=gid,include_recent_guild_activity_info=False,enums=False)
+              print("GUILD_KEYS",list(guild.keys()))
+              print("GUILD_SAMPLE",json.dumps(guild,ensure_ascii=False)[:10000])
           PY
       - if: always()
         run: docker rm -f swgoh-comlink 2>/dev/null || true
