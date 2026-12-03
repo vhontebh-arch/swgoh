@@ -7,12 +7,12 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 - Modów: **2196**
 - UPGRADE: **30**
 - SLICE: **1148**
-- SLICE_6E: **237**
+- SLICE_6E: **238**
 - CALIBRATE: **110**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
-- KEEP: **665**
+- KEEP: **664**
 
 ## Globalny optimizer 6-slotowy
 
@@ -24,7 +24,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | REPLACE | Arrow Speed 30 | POSTAĆ: TEEBO | Potency | 5B | 15 | 100.0% | 65.4% | 54.9% | 0.0% | 0.0% | 65.4% | slice |
 | REPLACE | Diamond Defense % 11.75% | POSTAĆ: HUNTERS3 | Potency | 5A | 15 | 100.0% | 65.8% | 52.4% | 43.5% | 83.3% | 65.8% | 6-dot |
 | PATCH | Cross Tenacity % 24% | MAGAZYN | Defense | 5B | 15 | 100.0% | 84.0% | 43.3% | 0.0% | 75.0% | 84.0% | slice |
-| PATCH | Diamond Defense % 11.75% | MAGAZYN | Potency | 5B | 15 | 100.0% | 72.9% | 42.4% | 0.0% | 91.7% | 72.9% | slice |
+| PATCH | Diamond Defense % 11.75% | MAGAZYN | Potency | 5B | 15 | 100.0% | 68.0% | 36.4% | 0.0% | 83.3% | 68.0% | slice |
 | PATCH | Arrow Health % 5.88% | MAGAZYN | Potency | 5D | 15 | 100.0% | 87.2% | 35.7% | 0.0% | 83.3% | 87.2% | slice |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: JARJARBINKS | Speed | 6A | 15 | 100.0% | 75.3% | 55.2% | 0.0% | 76.7% | 75.3% | calibration |
 | CALIBRATE | Arrow Speed 32 | POSTAĆ: JARJARBINKS | Speed | 6A | 15 | 100.0% | 58.2% | 54.9% | 0.0% | 0.0% | 58.2% | calibration |
@@ -129,7 +129,7 @@ PATCH-y używają tego samego slotu i setu co mod zabrany ze źródła, więc li
 | Krok | Typ | Operacja | Mod — parametry wyszukiwalne | Status |
 |---:|---|---|---|---|
 | 1 | MOD | HUNTERS3 → JARJARBINKS | Diamond / Potency / Defense % 11.75% / secondary: Speed 15, Protection 1724, Defense 5, Health 281 / 5★ A lvl15 | SAFE |
-| 2 | PATCH | MAGAZYN → HUNTERS3 | Diamond / Potency / Defense % 11.75% / secondary: Speed 11, Protection % 1.27%, Protection 1164, Health % 1.42% / 5★ B lvl15 | SAFE |
+| 2 | PATCH | MAGAZYN → HUNTERS3 | Diamond / Potency / Defense % 11.75% / secondary: Protection 1699, Offense % 0.8%, Speed 5, Health 428 / 5★ B lvl15 | SAFE |
 | 3 | MOD | TEEBO → JARJARBINKS | Arrow / Potency / Speed 30 / secondary: Health 256, Protection 698, Defense 6, Offense 121 / 5★ B lvl15 | SAFE |
 | 4 | PATCH | MAGAZYN → TEEBO | Arrow / Potency / Health % 5.88% / secondary: Speed 5, Offense 27, Protection % 2.1%, Offense % 1.05% / 5★ D lvl15 | SAFE |
 | 5 | MOD | COMMANDERAHSOKA → JARJARBINKS | Cross / Speed / Offense % 5.88% / secondary: Offense 43, Defense 7, Speed 15, Health 247 / 5★ C lvl15 | SAFE |
@@ -145,8 +145,8 @@ Analiza porównuje mody wyposażone z kandydatami z inventory dla każdego slotu
 | REPLACE | Arrow Speed 30 | POSTAĆ: TEEBO | Arrow | Potency | 5B | 15 | 54.9% | 0.00 | 54.9 | 54.9 | 12.7 | MOD: TEEBO -> JARJARBINKS; PATCH: MAGAZYN -> TEEBO |
 | REPLACE | Diamond Defense % 11.75% | POSTAĆ: HUNTERS3 | Diamond | Potency | 5A | 15 | 52.4% | 0.00 | 52.4 | 52.4 | 12.7 | MOD: HUNTERS3 -> JARJARBINKS; PATCH: MAGAZYN -> HUNTERS3 |
 | PATCH | Arrow Health % 5.88% | MAGAZYN | Arrow | Potency | 5D | 15 | 35.7% | 0.00 | 35.7 | 21.8 | 21.8 | MOD: TEEBO -> JARJARBINKS; PATCH: MAGAZYN -> TEEBO |
-| PATCH | Diamond Defense % 11.75% | MAGAZYN | Diamond | Potency | 5B | 15 | 42.4% | 0.00 | 42.4 | 7.1 | 7.1 | MOD: HUNTERS3 -> JARJARBINKS; PATCH: MAGAZYN -> HUNTERS3 |
 | PATCH | Cross Tenacity % 24% | MAGAZYN | Cross | Defense | 5B | 15 | 43.3% | 0.00 | 43.3 | 6.7 | 6.7 | MOD: COMMANDERAHSOKA -> JARJARBINKS; PATCH: MAGAZYN -> COMMANDERAHSOKA |
+| PATCH | Diamond Defense % 11.75% | MAGAZYN | Diamond | Potency | 5B | 15 | 36.4% | 0.00 | 36.4 | 2.2 | 2.2 | MOD: HUNTERS3 -> JARJARBINKS; PATCH: MAGAZYN -> HUNTERS3 |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: JARJARBINKS | Circle | Speed | 6A | 15 | 55.2% | 0.00 | 55.2 | 55.2 | 12.7 | — |
 | CALIBRATE | Arrow Speed 32 | POSTAĆ: JARJARBINKS | Arrow | Speed | 6A | 15 | 54.9% | 0.00 | 54.9 | 0.0 | 0.0 | — |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: SEVENTHSISTER | Diamond | Speed | 6A | 15 | 53.0% | 0.00 | 53.0 | 0.0 | 0.0 | — |
