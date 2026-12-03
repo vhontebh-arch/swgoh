@@ -39,7 +39,7 @@
       "role": "shared SWGOH.GG mod profiles",
       "bytes": 247386,
       "sha256": "23b6f79e551ea193acce2ac3fffbba738971bbe9534794aba6df595d3fd6e284",
-      "git_blob_sha": "8136aba4f240013858bfcd11c1c8df9e83e44f5a",
+      "git_blob_sha": "3532e3def5a680fd722112091407fae454cc8214",
       "source_branch": "optimizer-data",
       "source_commit": "4def8c8a67fb45343fb20d6f9453c9487df35a1a"
     },
