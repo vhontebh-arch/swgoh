@@ -1,0 +1,156 @@
+name: Build B1 Top 100 Guilds profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [optimizer-v2]
+    paths: [.github/workflows/build-b1-top100-profile.yml]
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9]
+    steps:
+      - name: Start Comlink
+        run: |
+          docker pull ghcr.io/swgoh-utils/swgoh-comlink:latest
+          docker run --name swgoh-comlink -d -p 3000:3000 -e APP_NAME=vhonte-b1-top100-${{ matrix.shard }} ghcr.io/swgoh-utils/swgoh-comlink:latest
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:3000/ >/dev/null 2>&1 && break || sleep 2; done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check swgoh_comlink==2.3.0
+      - name: Fetch shard ${{ matrix.shard }}
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          python - <<'PY'
+          import json, os, time
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from swgoh_comlink import SwgohComlink
+          shard=int(os.environ["SHARD"])
+          with SwgohComlink(url="http://127.0.0.1:3000",version_cache_ttl=0) as c:
+              board=c.get_guild_leaderboard(leaderboard_id=[{"leaderboardType":3,"monthOffset":0}],count=100,enums=False)
+              guilds=(board.get("leaderboard") or [{}])[0].get("guild",[])
+              if len(guilds)!=100: raise RuntimeError(f"Expected 100 Top GP guilds, got {len(guilds)}")
+              player_ids=set()
+              for i,g in enumerate(guilds,1):
+                  gd=c.get_guild(guild_id=g["id"],include_recent_guild_activity_info=False,enums=False)
+                  player_ids.update(str(m["playerId"]) for m in gd.get("member",[]) if m.get("playerId"))
+              ordered=sorted(player_ids)
+              lo=len(ordered)*shard//10
+              hi=len(ordered)*(shard+1)//10
+              ids=ordered[lo:hi]
+              print("SHARD",shard,"PLAYERS",len(ids),"TOTAL",len(ordered),flush=True)
+              def fetch(pid):
+                  error=None
+                  for attempt in range(5):
+                      try: return pid,c.get_player(player_id=pid,enums=False),None
+                      except Exception as e:
+                          error=str(e); time.sleep(min(5,0.3*2**attempt))
+                  return pid,None,error
+              results=[]
+              errors=[]
+              with ThreadPoolExecutor(max_workers=10) as pool:
+                  futures=[pool.submit(fetch,pid) for pid in ids]
+                  for i,f in enumerate(as_completed(futures),1):
+                      pid,data,error=f.result()
+                      if data is not None: results.append(data)
+                      else: errors.append({"playerId":pid,"error":error})
+                      if i%100==0: print("DONE",shard,i,"/",len(ids),"OK",len(results),"ERR",len(errors),flush=True)
+          rows=[]
+          for player in results:
+              for unit in player.get("rosterUnit",[]):
+                  if not str(unit.get("definitionId","")).startswith("B1MERCDROID:"): continue
+                  mods=unit.get("equippedStatMod") or []
+                  if len(mods)!=6: continue
+                  rows.append(mods)
+          out={"shard":shard,"players_requested":len(ids),"players_fetched":len(results),"player_errors":errors,"fully_modded_b1_mods":rows}
+          with open("b1-shard.json","w") as f: json.dump(out,f)
+          print("B1_FULLY_MODDED",len(rows),"PLAYER_ERRORS",len(errors),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b1-top100-shard-${{ matrix.shard }}
+          path: b1-shard.json
+          retention-days: 3
+      - if: always()
+        run: docker rm -f swgoh-comlink 2>/dev/null || true
+  aggregate:
+    needs: collect
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: b1-top100-shard-*
+          path: shards
+          merge-multiple: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build profile JSON
+        run: |
+          python - <<'PY'
+          import json,glob,statistics,os
+          from collections import Counter,defaultdict
+          from datetime import datetime,timezone
+          SET_NAMES={1:"Health",2:"Offense",3:"Defense",4:"Speed",5:"Crit Chance",6:"Crit Damage",7:"Potency",8:"Tenacity"}
+          SET_SIZES={"Health":2,"Offense":4,"Defense":2,"Speed":4,"Crit Chance":2,"Crit Damage":4,"Potency":2,"Tenacity":2}
+          SLOT_NAMES={1:"Square",2:"Arrow",3:"Diamond",4:"Triangle",5:"Circle",6:"Cross"}
+          STAT_NAMES={1:"Health",5:"Speed",16:"Critical Damage %",17:"Potency",18:"Tenacity",28:"Protection",39:"Accuracy",41:"Offense",42:"Defense",48:"Offense %",49:"Defense %",53:"Critical Chance %",54:"Critical Avoidance",55:"Health %",56:"Protection %",57:"Speed %"}
+          FLAT={1,5,28,41,42}; PERCENT={16,17,18,48,49,53,54,55,56,57}
+          def getstat(mod,key):
+              s=(mod.get(key) or {}).get("stat") or {}; sid=int(s.get("unitStatId",-1))
+              val=float(s.get("statValueDecimal","0"))
+              if sid in FLAT: val/=10000
+              elif sid in PERCENT: val/=100
+              return STAT_NAMES.get(sid,f"Stat {sid}"),val
+          rows=[]; errors=[]; fetched=0; requested=0
+          files=glob.glob("shards/**/b1-shard.json",recursive=True)
+          if len(files)!=10: raise RuntimeError(f"Expected 10 shard files, found {len(files)}")
+          for fn in files:
+              d=json.load(open(fn)); rows.extend(d["fully_modded_b1_mods"]); errors.extend(d["player_errors"])
+              fetched+=d["players_fetched"]; requested+=d["players_requested"]
+          if len(rows)<100: raise RuntimeError(f"Insufficient fully modded B1 sample: {len(rows)}")
+          sets=Counter(); prim={x:Counter() for x in ("Arrow","Triangle","Circle","Cross")}
+          sec=Counter(); vals=defaultdict(list)
+          for mods in rows:
+              sc=Counter()
+              for m in mods:
+                  definition=str(m.get("definitionId","")).zfill(3)
+                  setid,slotid=int(definition[0]),int(definition[2])
+                  sn=SET_NAMES[setid]; sc[sn]+=1
+                  slot=SLOT_NAMES[slotid]
+                  if slot in prim:
+                      n,_=getstat(m,"primaryStat"); prim[slot][n]+=1
+                  for x in m.get("secondaryStat") or []:
+                      stat=x.get("stat") or {}; sid=int(stat.get("unitStatId",-1))
+                      name=STAT_NAMES.get(sid,f"Stat {sid}")
+                      v=float(stat.get("statValueDecimal","0"))
+                      if sid in FLAT: v/=10000
+                      elif sid in PERCENT: v/=100
+                      sec[name]+=1; vals[name].append(v)
+              combo=[]
+              for name,n in sc.items():
+                  size=SET_SIZES[name]
+                  if n%size: raise RuntimeError(f"Invalid set count {name}={n}")
+                  groups=n//size
+                  combo.append((-n,name,("" if groups==1 else "Double " if groups==2 else "Triple ")+name))
+              sets[" + ".join(x[2] for x in sorted(combo))]+=1
+          def pct(c,total): return {k:round(v*100/total,4) for k,v in sorted(c.items(),key=lambda z:(-z[1],z[0]))}
+          sec_focus={}
+          for name,count in sec.most_common(4):
+              sec_focus[name]={"average":round(statistics.mean(vals[name]),4),"focus_pct":round(count/(sum(sec.values()))*100,4)}
+          result={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"guild_count":100,"unique_players_requested":requested,"players_fetched":fetched,"player_error_count":len(errors),"b1_fully_modded_count":len(rows),"source":{"name":"Top 100 Guilds","url":"https://swgoh.gg/units/mercenary-guard-droid-b1/best-mods/?s=GUILDTOP100","units_fully_modded":len(rows),"set_combinations_pct":pct(sets,len(rows)),"primary_pct":{k:pct(v,len(rows)) for k,v in prim.items()},"secondary_focus":sec_focus,"source_method":"Comlink live aggregation of all players in the Top 100 guilds by Galactic Power"}}
+          open("b1_top100_profile.json","w").write(json.dumps(result,ensure_ascii=False,indent=2))
+          print(json.dumps(result,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b1-top100-profile
+          path: b1_top100_profile.json
+          retention-days: 7
