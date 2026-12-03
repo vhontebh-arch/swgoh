@@ -201,5 +201,32 @@ class UnifiedScoringTests(unittest.TestCase):
         self.assertEqual(selected_arrow["id"], "arrow-actual")
 
 
+    def test_primary_stat_aliases_and_fixed_slot_primaries(self):
+        profile = {
+            "primary_preferences": {
+                "Arrow": {"Health": 0.5},
+                "Circle": {"Protection": 0.75},
+                "Cross": {"Potency": 1.0},
+            },
+            "secondary_preferences": {},
+            "set_preferences": {},
+        }
+        cases = [
+            ("arrow", "Arrow", "Health %", 16.0, 50.0),
+            ("circle", "Circle", "Protection %", 24.0, 75.0),
+            ("cross", "Cross", "Potency %", 30.0, 100.0),
+            # Square and Diamond have fixed primary stats and are not listed
+            # in SWGOH.GG's variable-primary tables.
+            ("square", "Square", "Offense %", 8.5, 100.0),
+            ("diamond", "Diamond", "Defense %", 20.0, 100.0),
+        ]
+        for mod_id, slot, stat, value, expected in cases:
+            with self.subTest(slot=slot, stat=stat):
+                mod = make_mod(mod_id, slot, stat, value)
+                components = profile_mod_score_components(mod, profile)
+                self.assertAlmostEqual(components["primaryFit"], expected, places=1)
+
+
+
 if __name__ == "__main__":
     unittest.main()
