@@ -37,11 +37,11 @@
     },
     "mod_profiles.json": {
       "role": "shared SWGOH.GG mod profiles",
-      "bytes": 236160,
-      "sha256": "04d77f88bde3a282ed5f01b225d97ef71265598ea98f45dbb86f0c5d9a07f8d0",
-      "git_blob_sha": "78435cc23aa228f984f099396c3f8edbf3179383",
-      "source_branch": "main",
-      "source_commit": "018c723e2e53e36bea364ac4188da80a071d7dde"
+      "bytes": 247386,
+      "sha256": "23b6f79e551ea193acce2ac3fffbba738971bbe9534794aba6df595d3fd6e284",
+      "git_blob_sha": "8136aba4f240013858bfcd11c1c8df9e83e44f5a",
+      "source_branch": "optimizer-data",
+      "source_commit": "4def8c8a67fb45343fb20d6f9453c9487df35a1a"
     },
     "swgoh_972824625.json": {
       "role": "raw Comlink player export",
@@ -104,6 +104,6 @@
     "mod_rows": 2196,
     "c3po_unequipped_mods": 489
   },
-  "profiles_published_at": "2026-11-24T15:14:00Z",
-  "profiles_source_commit": "d5f0ad17fb3c68b173e7ebdc9f046cb8463883f0"
+  "profiles_published_at": "2026-12-03T11:01:52Z",
+  "profiles_source_commit": "4def8c8a67fb45343fb20d6f9453c9487df35a1a"
 }
