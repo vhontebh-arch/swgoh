@@ -563,11 +563,19 @@ def profile_mod_score_components(row, profile):
     """Shared 40/60 per-mod scoring used by both build search and donor fit."""
     slot = str(row.get("slot", "") or "")
     primary = str(row.get("primaryStat", "") or "")
-    primary_pref = max(0.0, min(1.0, float(
-        profile.get("primary_preferences", {}).get(slot, {}).get(primary, 0.0)
-    )))
-    primary_value = number(row.get("primaryValue", 0), 0.0)
     primary_base = primary.replace("%", "").strip()
+    slot_preferences = profile.get("primary_preferences", {}).get(slot, {}) or {}
+    # SWGOH.GG names variable primaries without a percent sign (e.g. Health),
+    # while the inventory export names the same primary as Health %.
+    # Square and Diamond have fixed primaries and are not present in the
+    # SWGOH.GG variable-primary tables, so do not score them as a mismatch.
+    if slot in {"Square", "Diamond"} and not slot_preferences:
+        primary_pref = 1.0
+    else:
+        primary_pref = max(0.0, min(1.0, float(
+            slot_preferences.get(primary, slot_preferences.get(primary_base, 0.0))
+        )))
+    primary_value = number(row.get("primaryValue", 0), 0.0)
     primary_ceiling = PROFILE_PRIMARY_MAX_6DOT.get(primary_base, 0.0)
     primary_quality = (
         max(0.0, min(1.0, primary_value / primary_ceiling))
