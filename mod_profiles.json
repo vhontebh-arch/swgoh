@@ -6521,7 +6521,7 @@
       "name": "Mercenary Guard Droid (B1)",
       "role": "tank",
       "source_model": {
-        "method": "live SWGOH.GG Best Mods pages; equal-weight average of configured slices",
+        "method": "live SWGOH.GG Kyber Best Mods slice plus direct Comlink aggregation of all players in the Top 100 GP guilds; equal-weight average of the two configured slices",
         "refreshed_at_utc": "2026-12-03T11:01:52Z",
         "sources": [
           {
@@ -6711,7 +6711,7 @@
                 "focus_pct": 7.8544
               }
             },
-            "source_method": "Comlink live aggregation of all players in the Top 100 guilds by Galactic Power",
+            "source_method": "Comlink live aggregation of all 4,998 players in the Top 100 guilds by Galactic Power; 4,468 B1 units with all six mod slots equipped",
             "checked_at_utc": "2026-12-03T11:01:52.035138+00:00"
           }
         ]
