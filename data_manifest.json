@@ -17,15 +17,15 @@
       "sha256": "9f0924a65b3560a188cc43089e64bfaf71ef095316f56287c0ac350e1fefd331",
       "git_blob_sha": "6002f21b4cec872e80a60511cade66bb103bc96b",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "roster.csv": {
       "role": "derived character roster",
       "bytes": 25512,
-      "sha256": "b65446ed5130296d539af226cfd71bed099deb3f4fddb6ecb246e5633e2c0d2c",
-      "git_blob_sha": "65715e64d2aeeaf6083bbca474abb157dc27088c",
+      "sha256": "93d309824820340ebd5d29cb39c10134356110b252e2bb2ccbffd604c4e660c9",
+      "git_blob_sha": "c3b7ee87f423ee41618bc07e8c0bd7e86b1bd6e7",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "c3po.json": {
       "role": "C3PO inventory export",
@@ -33,7 +33,7 @@
       "sha256": "3cccb8af2713e984e70e1f522e3ddb3ed518b8c457616c5f0b7f8ce94a21d75b",
       "git_blob_sha": "d1ed22655806427d5a1acfcf280298cdc3bb4d12",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "mod_profiles.json": {
       "role": "shared SWGOH.GG mod profiles",
@@ -41,15 +41,15 @@
       "sha256": "23b6f79e551ea193acce2ac3fffbba738971bbe9534794aba6df595d3fd6e284",
       "git_blob_sha": "3532e3def5a680fd722112091407fae454cc8214",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "swgoh_972824625.json": {
       "role": "raw Comlink player export",
-      "bytes": 3400906,
-      "sha256": "6e32b5a98a00d995eb86777ab7351d28716b6d517af91fde8d223f15e41cff94",
-      "git_blob_sha": "c9fa3ce36279c11bf635b50a5cf285d9affef710",
+      "bytes": 3401187,
+      "sha256": "c53dbfb63ac000c85c1bddcc0cdf60df15a3aa2d5ea5fafa878b19ba28488112",
+      "git_blob_sha": "0217c8cc9bbd5857fe3cca6d2eac8a72696dd158",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "data.json": {
       "role": "normalized current game data",
@@ -57,7 +57,7 @@
       "sha256": "b4f2e5bebef1f5068973151c62da7475a855193d3be74465dcb3888996e64e2b",
       "git_blob_sha": "4bdef3073609dc8bbcd54cd57dcb5a14b853c45a",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "localization.json": {
       "role": "current ENG_US localization",
@@ -65,7 +65,7 @@
       "sha256": "24dcf3ad798be3f707d116d9d42c5f01d458fc97ef15031cb853c214be249a3c",
       "git_blob_sha": "7766d13ba4b7c1b4d737844705c8d73dc263ad15",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     },
     "ships.csv": {
       "role": "derived ship roster",
@@ -73,7 +73,7 @@
       "sha256": "8aa0b20343de5cde0330c9964a703736629faa467ce2ad67e14fb068f76f78f9",
       "git_blob_sha": "43c8efc2d7264c52a62cf9fba3dfebdbbed94158",
       "source_branch": "main",
-      "source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c"
+      "source_commit": "8e64dc27141d923296040e7d3c130924987979a8"
     }
   },
   "notes": [
@@ -92,12 +92,12 @@
     "Added Grogu & Anzellans profile from fresh Top 1000 Kyber GAC and Top 100 Guilds Best Mods pages; updated canonical snapshot manifest."
   ],
   "snapshot": {
-    "published_at": "2026-12-14T13:41:51.122177+00:00",
-    "player_export_acquired_at": "2026-12-14T13:41:29Z",
+    "published_at": "2026-12-15T11:57:23.800928+00:00",
+    "player_export_acquired_at": "2026-12-15T11:57:06Z",
     "producer_repository": "vhontebh-arch/swgoh",
     "producer_branch": "main",
-    "producer_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c",
-    "c3po_source_commit": "1bcb1d22098ba103523108cb2415a852c8b5e27e",
+    "producer_commit": "8e64dc27141d923296040e7d3c130924987979a8",
+    "c3po_source_commit": "dd0c531dc19a31378b9b9efee53b9b3104c0018c",
     "player_roster_units": 384,
     "character_rows": 318,
     "ship_rows": 66,
