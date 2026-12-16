@@ -6,9 +6,9 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 
 - Modów: **2196**
 - UPGRADE: **30**
-- SLICE: **1149**
+- SLICE: **1148**
 - SLICE_6E: **236**
-- CALIBRATE: **110**
+- CALIBRATE: **111**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
@@ -35,6 +35,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Cross Potency % 30% | POSTAĆ: LUKESTARKILLER | Speed | 6A | 15 | 100.0% | 68.2% | 52.3% | 0.0% | 79.2% | 68.2% | calibration |
 | CALIBRATE | Circle Health % 16% | POSTAĆ: KUIIL | Health | 6A | 15 | 100.0% | 62.5% | 51.5% | 0.0% | 80.0% | 62.5% | calibration |
 | CALIBRATE | Triangle Critical Chance % 20% | POSTAĆ: JARJARBINKS | Speed | 6A | 15 | 100.0% | 71.0% | 51.2% | 0.0% | 86.7% | 71.0% | calibration |
+| CALIBRATE | Circle Health % 16% | POSTAĆ: EMPERORPALPATINE | Potency | 6A | 15 | 100.0% | 83.8% | 50.3% | 0.0% | 76.7% | 83.8% | calibration |
 | CALIBRATE | Cross Potency % 30% | POSTAĆ: JARJARBINKS | Potency | 6A | 15 | 100.0% | 73.2% | 50.1% | 0.0% | 80.0% | 73.2% | calibration |
 | CALIBRATE | Arrow Protection % 24% | POSTAĆ: DEDRAMEERO | Speed | 6A | 15 | 100.0% | 68.2% | 49.7% | 0.0% | 80.0% | 68.2% | calibration |
 | CALIBRATE | Cross Offense % 8.5% | POSTAĆ: ADMIRALPIETT | Speed | 6A | 15 | 100.0% | 57.0% | 48.3% | 0.0% | 75.0% | 57.0% | calibration |
@@ -94,7 +95,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Triangle Health % 16% | POSTAĆ: LUKESTARKILLER | Potency | 6A | 15 | 100.0% | 65.1% | 33.8% | 0.0% | 83.3% | 65.1% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: GRANDADMIRALTHRAWN | Speed | 6A | 15 | 100.0% | 83.5% | 33.4% | 0.0% | 75.0% | 83.5% | calibration |
 | CALIBRATE | Cross Tenacity % 35% | POSTAĆ: REY | Critical Damage | 6A | 15 | 100.0% | 63.0% | 33.2% | 0.0% | 83.3% | 63.0% | calibration |
-| CALIBRATE | Triangle Health % 16% | POSTAĆ: OPERATIVE | Speed | 6A | 15 | 100.0% | 62.8% | 32.7% | 0.0% | 66.7% | 62.8% | calibration |
 
 ### JARJARBINKS — najlepszy wirtualny build 6/6
 
