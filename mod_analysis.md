@@ -6,9 +6,9 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 
 - Modów: **2196**
 - UPGRADE: **30**
-- SLICE: **1151**
+- SLICE: **1150**
 - SLICE_6E: **233**
-- CALIBRATE: **111**
+- CALIBRATE: **112**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
@@ -47,6 +47,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: COMMANDERLUKESKYWALKER | Offense | 6A | 15 | 100.0% | 79.4% | 47.1% | 0.0% | 87.5% | 79.4% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: FIFTHBROTHER | Speed | 6A | 15 | 100.0% | 66.7% | 46.6% | 0.0% | 70.8% | 66.7% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: COMMANDERLUKESKYWALKER | Offense | 6A | 15 | 100.0% | 76.0% | 46.3% | 0.0% | 80.0% | 76.0% | calibration |
+| CALIBRATE | Arrow Health % 16% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 73.5% | 45.8% | 0.0% | 83.3% | 73.5% | calibration |
 | CALIBRATE | Circle Health % 16% | POSTAĆ: EPIXFINN | Speed | 6A | 15 | 100.0% | 65.8% | 45.7% | 0.0% | 88.9% | 65.8% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: JEDIKNIGHTREVAN | Speed | 6A | 15 | 100.0% | 64.5% | 45.1% | 0.0% | 79.2% | 64.5% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: LUKESTARKILLER | Speed | 6A | 15 | 100.0% | 56.8% | 44.3% | 0.0% | 72.2% | 56.8% | calibration |
@@ -94,7 +95,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: 50RT | Potency | 6A | 15 | 100.0% | 78.3% | 33.8% | 0.0% | 70.0% | 78.3% | calibration |
 | CALIBRATE | Triangle Health % 16% | POSTAĆ: LUKESTARKILLER | Potency | 6A | 15 | 100.0% | 65.1% | 33.8% | 0.0% | 83.3% | 65.1% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: GRANDADMIRALTHRAWN | Speed | 6A | 15 | 100.0% | 83.5% | 33.4% | 0.0% | 75.0% | 83.5% | calibration |
-| CALIBRATE | Cross Tenacity % 35% | POSTAĆ: REY | Critical Damage | 6A | 15 | 100.0% | 63.0% | 33.2% | 0.0% | 83.3% | 63.0% | calibration |
 
 ### JARJARBINKS — najlepszy wirtualny build 6/6
 
