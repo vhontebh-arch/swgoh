@@ -6,9 +6,9 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 
 - Modów: **2196**
 - UPGRADE: **30**
-- SLICE: **1150**
+- SLICE: **1149**
 - SLICE_6E: **233**
-- CALIBRATE: **112**
+- CALIBRATE: **113**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
@@ -50,6 +50,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Arrow Health % 16% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 73.5% | 45.8% | 0.0% | 83.3% | 73.5% | calibration |
 | CALIBRATE | Circle Health % 16% | POSTAĆ: EPIXFINN | Speed | 6A | 15 | 100.0% | 65.8% | 45.7% | 0.0% | 88.9% | 65.8% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: JEDIKNIGHTREVAN | Speed | 6A | 15 | 100.0% | 64.5% | 45.1% | 0.0% | 79.2% | 64.5% | calibration |
+| CALIBRATE | Triangle Offense % 8.5% | POSTAĆ: EMPERORPALPATINE | Speed | 6A | 15 | 100.0% | 65.0% | 45.0% | 0.0% | 75.0% | 65.0% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: LUKESTARKILLER | Speed | 6A | 15 | 100.0% | 56.8% | 44.3% | 0.0% | 72.2% | 56.8% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: EPIXFINN | Speed | 6A | 15 | 100.0% | 68.8% | 43.8% | 0.0% | 77.8% | 68.8% | calibration |
 | CALIBRATE | Circle Health % 16% | POSTAĆ: HONDO | Speed | 6A | 15 | 100.0% | 55.3% | 43.5% | 0.0% | 83.3% | 55.3% | calibration |
@@ -94,7 +95,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Cross Protection % 24% | POSTAĆ: REYJEDITRAINING | Health | 6A | 15 | 100.0% | 61.2% | 34.1% | 0.0% | 83.3% | 61.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: 50RT | Potency | 6A | 15 | 100.0% | 78.3% | 33.8% | 0.0% | 70.0% | 78.3% | calibration |
 | CALIBRATE | Triangle Health % 16% | POSTAĆ: LUKESTARKILLER | Potency | 6A | 15 | 100.0% | 65.1% | 33.8% | 0.0% | 83.3% | 65.1% | calibration |
-| CALIBRATE | Circle Protection % 24% | POSTAĆ: GRANDADMIRALTHRAWN | Speed | 6A | 15 | 100.0% | 83.5% | 33.4% | 0.0% | 75.0% | 83.5% | calibration |
 
 ### JARJARBINKS — najlepszy wirtualny build 6/6
 
