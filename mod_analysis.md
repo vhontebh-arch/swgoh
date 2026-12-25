@@ -7,8 +7,8 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 - Modów: **2196**
 - UPGRADE: **30**
 - SLICE: **1149**
-- SLICE_6E: **233**
-- CALIBRATE: **113**
+- SLICE_6E: **232**
+- CALIBRATE: **114**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
@@ -43,6 +43,7 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Square Offense % 8.5% | POSTAĆ: GLREY | Offense | 6A | 15 | 100.0% | 76.7% | 47.9% | 0.0% | 80.0% | 76.7% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: GLREY | Offense | 6A | 15 | 100.0% | 74.3% | 47.9% | 0.0% | 93.3% | 74.3% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: JARJARBINKS | Potency | 6A | 15 | 100.0% | 68.2% | 47.9% | 0.0% | 75.0% | 68.2% | calibration |
+| CALIBRATE | Cross Potency % 30% | POSTAĆ: EMPERORPALPATINE | Potency | 6A | 15 | 100.0% | 81.7% | 47.8% | 0.0% | 88.9% | 81.7% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: HERMITYODA | Speed | 6A | 15 | 100.0% | 71.5% | 47.6% | 0.0% | 79.2% | 71.5% | calibration |
 | CALIBRATE | Diamond Defense % 20% | POSTAĆ: COMMANDERLUKESKYWALKER | Offense | 6A | 15 | 100.0% | 79.4% | 47.1% | 0.0% | 87.5% | 79.4% | calibration |
 | CALIBRATE | Circle Protection % 24% | POSTAĆ: FIFTHBROTHER | Speed | 6A | 15 | 100.0% | 66.7% | 46.6% | 0.0% | 70.8% | 66.7% | calibration |
@@ -94,7 +95,6 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 | CALIBRATE | Triangle Protection % 24% | POSTAĆ: SANASTARROS | Health | 6A | 15 | 100.0% | 70.3% | 35.2% | 0.0% | 61.1% | 70.3% | calibration |
 | CALIBRATE | Cross Protection % 24% | POSTAĆ: REYJEDITRAINING | Health | 6A | 15 | 100.0% | 61.2% | 34.1% | 0.0% | 83.3% | 61.2% | calibration |
 | CALIBRATE | Triangle Critical Damage % 42% | POSTAĆ: 50RT | Potency | 6A | 15 | 100.0% | 78.3% | 33.8% | 0.0% | 70.0% | 78.3% | calibration |
-| CALIBRATE | Triangle Health % 16% | POSTAĆ: LUKESTARKILLER | Potency | 6A | 15 | 100.0% | 65.1% | 33.8% | 0.0% | 83.3% | 65.1% | calibration |
 
 ### JARJARBINKS — najlepszy wirtualny build 6/6
 
