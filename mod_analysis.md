@@ -6,13 +6,13 @@ W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłą
 
 - Modów: **2196**
 - UPGRADE: **30**
-- SLICE: **1147**
+- SLICE: **1148**
 - SLICE_6E: **233**
 - CALIBRATE: **114**
 - EQUIP: **0**
 - REPLACE: **3**
 - PATCH: **3**
-- KEEP: **666**
+- KEEP: **665**
 
 ## Globalny optimizer 6-slotowy
 
