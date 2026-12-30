@@ -4,8 +4,8 @@ Model rozdziela **jakość obecnych rolli**, **potencjał dalszego rozwoju**, **
 
 W raportach przeznaczonych do ręcznego wykonania mod identyfikowany jest wyłącznie przez slot, set, primary, secondary, gwiazdki, tier i poziom; wewnętrzne ID nie są pokazywane.
 
-- Modów: **2196**
-- UPGRADE: **30**
+- Modów: **2224**
+- UPGRADE: **58**
 - SLICE: **1148**
 - SLICE_6E: **233**
 - CALIBRATE: **114**

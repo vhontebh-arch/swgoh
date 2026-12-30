@@ -6,8 +6,9 @@
 
 | ID | Przedmiot | Wymagane | Posiadane | Brakuje |
 |---|---|---:|---:|---:|
-| `172Salvage` | Mk 7 Kyrotech Shock Prod Prototype Salvage | 100 | 21 | **79** |
-| `170PrototypeSalvage` | Mk 12 ArmaTek Holo Lens Prototype Salvage | 50 | 12 | **38** |
+| `123Component` | Mk 8 Neuro-Saav Electrobinoculars Component | 50 | 6 | **44** |
+| `172Salvage` | Mk 7 Kyrotech Shock Prod Prototype Salvage | 100 | 84 | **16** |
+| `170PrototypeSalvage` | Mk 12 ArmaTek Holo Lens Prototype Salvage | 50 | 49 | **1** |
 
 ## Szczegóły
 
@@ -26,8 +27,9 @@ Gear: **G13 → G13** Relic: **R5 → R5**
 
 | ID | Przedmiot | Brakuje |
 |---|---|---:|
-| `172Salvage` | Mk 7 Kyrotech Shock Prod Prototype Salvage | **79** |
-| `170PrototypeSalvage` | Mk 12 ArmaTek Holo Lens Prototype Salvage | **38** |
+| `123Component` | Mk 8 Neuro-Saav Electrobinoculars Component | **44** |
+| `172Salvage` | Mk 7 Kyrotech Shock Prod Prototype Salvage | **16** |
+| `170PrototypeSalvage` | Mk 12 ArmaTek Holo Lens Prototype Salvage | **1** |
 
 ## Informacje techniczne
 
